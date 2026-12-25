@@ -1,0 +1,5 @@
+# Static site: no build step, just publish the frontend folder.
+# Setting base here overrides the base directory in the Netlify project settings.
+[build]
+  base = "."
+  publish = "frontend"
