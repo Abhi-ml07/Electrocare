@@ -1,0 +1,5 @@
+# The site is plain static files in frontend/, so there is no build command.
+# "base" here overrides the base directory set in the Netlify UI.
+[build]
+  base = "frontend"
+  publish = "."
